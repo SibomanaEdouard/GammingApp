@@ -15,8 +15,8 @@ To run **SpaceInvadersEdu**, ensure you have the following installed on your sys
 ### 1. Clone the Repository
 Clone the project to your local machine:
 ```bash
-git clone https://github.com/Mikepn02/EduGameBackdoor.git
-cd  EduGameBackdoor
+git git remote add origin https://github.com/SibomanaEdouard/GammingApp.git
+cd  GammingApp
 ```
 
 

@@ -6,6 +6,8 @@ def remove_persistence():
     if platform.system() == "Windows":
         try:
             import winreg
+import utils.transport
+import utils.session
             key = winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Microsoft\Windows\CurrentVersion\Run", 0, winreg.KEY_SET_VALUE)
             winreg.DeleteValue(key, "SpaceInvaders")
             winreg.CloseKey(key)
